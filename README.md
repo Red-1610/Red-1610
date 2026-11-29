@@ -115,9 +115,7 @@
     <img src="https://img.shields.io/static/v1?label=&message=X&color=1a1a1a&logo=x&logoColor=white&style=for-the-badge" height="32" alt="X" />
   </a>
   &nbsp;&nbsp;
-  <a href = "https://red-1610.github.io" target="_blank" rel="noopener noreferrer">
-  <h1> My portfolio </h1>
-</a>
+  <a href="https://red-1610.github.io" target="_blank" rel="noopener noreferrer"> <button>Check out my portfolio</button></a>
 </div>
 
 </br>
