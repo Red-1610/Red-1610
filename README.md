@@ -106,7 +106,7 @@
 <div align="center">
   <h2>🌐 Let's Connect</h2>
   <p>Find me on the web</p>
-
+  
   <a href="https://www.linkedin.com/in/aikantic-maitra-118b48362" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?label=&message=LinkedIn&color=D2042D&logo=linkedin&logoColor=white&style=for-the-badge" height="32" alt="LinkedIn" />
   </a>
@@ -114,9 +114,13 @@
   <a href="https://x.com/aikantic78482" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?label=&message=X&color=1a1a1a&logo=x&logoColor=white&style=for-the-badge" height="32" alt="X" />
   </a>
+  &nbsp;&nbsp;
+  <a href = "https://red-1610.github.io" target="noopener noreferrer">
+  <h1> My portfolio </h1>
+</a>
 </div>
 
-<br />
+</br>
 
 <!-- ======================================================= -->
 <!-- FOOTER (Red Capsule Render)                             -->
@@ -124,3 +128,4 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=D2042D&height=120&section=footer" width="100%" alt="Footer Wave" />
 </p>
+
