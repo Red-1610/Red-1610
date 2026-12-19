@@ -39,7 +39,7 @@
       </p>
       <ul>
         <li><strong>Core Focus:</strong> Scalable microservices, high-throughput API infrastructure, and robust backend engineering.</li>
-        <li><strong>Currently Exploring:</strong> Distributed systems orchestration, cloud-native data pipelines, and resource-efficient runtime execution and Quantum Coumputing essentials.</li>
+        <li><strong>Currently Exploring:</strong> Distributed systems orchestration, cloud-native data pipelines, resource-efficient runtime execution, and Quantum Computing essentials.</li>
         <li><strong>Philosophy:</strong> <em>"Slow but steady wins the race"</em> — prioritizing deliberate architectural design over fragile boilerplate.</li>
         <li>🎯 <strong>Goals:</strong> Contribute to tier-1 open-source initiatives and engineer high-impact developer tooling and private services.</li>
       </ul>
@@ -115,10 +115,12 @@
     <img src="https://img.shields.io/static/v1?label=&message=X&color=1a1a1a&logo=x&logoColor=white&style=for-the-badge" height="32" alt="X" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://red-1610.github.io" target="_blank" rel="noopener noreferrer"> <button>Check out my portfolio</button></a>
+  <a href="https://red-1610.github.io" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/static/v1?label=&message=Portfolio&color=D2042D&logo=googlechrome&logoColor=white&style=for-the-badge" height="32" alt="Portfolio" />
+  </a>
 </div>
 
-</br>
+<br />
 
 <!-- ======================================================= -->
 <!-- FOOTER (Red Capsule Render)                             -->
@@ -126,4 +128,3 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=D2042D&height=120&section=footer" width="100%" alt="Footer Wave" />
 </p>
-
