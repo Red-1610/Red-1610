@@ -35,7 +35,7 @@
     <td width="65%" valign="top">
       <h3>🚀 About Me</h3>
       <p>
-        I am a systems-focused backend engineer dedicated to crafting resilient, distributed architectures for data-intensive applications. My engineering approach prioritizes memory predictability, concurrency primitives, and deterministic execution over fragile framework abstraction.
+        I am a systems-focused backend enthuest dedicated to crafting resilient, distributed architectures for data-intensive applications. My engineering approach prioritizes memory predictability, concurrency primitives, and deterministic execution over fragile framework abstraction.
       </p>
       <ul>
         <li><strong>Core Focus:</strong> Scalable microservices, high-throughput API infrastructure, and robust backend engineering.</li>
