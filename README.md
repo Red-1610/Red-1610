@@ -106,7 +106,7 @@
 <div align="center">
   <h2>🌐 Let's Connect</h2>
   <p>Find me on the web</p>
-  
+
   <a href="https://www.linkedin.com/in/aikantic-maitra-118b48362" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?label=&message=LinkedIn&color=D2042D&logo=linkedin&logoColor=white&style=for-the-badge" height="32" alt="LinkedIn" />
   </a>
@@ -117,6 +117,20 @@
   &nbsp;&nbsp;
   <a href="https://red-1610.github.io" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?label=&message=Portfolio&color=D2042D&logo=googlechrome&logoColor=white&style=for-the-badge" height="32" alt="Portfolio" />
+  </a>
+
+  <br /><br />
+
+  <a href="https://leetcode.com/u/AikanticRED616/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/static/v1?label=&message=LeetCode&color=1a1a1a&logo=leetcode&logoColor=white&style=for-the-badge" height="32" alt="LeetCode" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://codeforces.com/profile/aikantic_2980" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/static/v1?label=&message=Codeforces&color=D2042D&logo=codeforces&logoColor=white&style=for-the-badge" height="32" alt="Codeforces" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.kaggle.com/aikanticmaitra" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/static/v1?label=&message=Kaggle&color=1a1a1a&logo=kaggle&logoColor=white&style=for-the-badge" height="32" alt="Kaggle" />
   </a>
 </div>
 
